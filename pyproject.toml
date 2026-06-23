@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bruker_mri"
+version = "0.1.0"
+description = "Bruker MRI data loading and reconstruction utilities"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.19.0",
+    "brukerapi",
+    "nibabel",
+]
+authors = [{name = "Research Group"}]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+include = ["bruker_mri", "bruker_mri.*"]
